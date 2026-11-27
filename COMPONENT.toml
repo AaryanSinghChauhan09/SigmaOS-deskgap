@@ -1,0 +1,5 @@
+[component]
+name = "SigmaOS-deskgap"
+version = "0.1.0"
+category = "gui-platform"
+description = "SigmaOS DeskGap — desktop app framework using system WebView"
