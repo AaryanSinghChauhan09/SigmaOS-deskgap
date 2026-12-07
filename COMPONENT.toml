@@ -3,3 +3,9 @@ name = "SigmaOS-deskgap"
 version = "0.1.0"
 category = "gui-platform"
 description = "SigmaOS DeskGap — desktop app framework using system WebView"
+
+[consolidation]
+status = "consolidated"
+into = "SigmaOS-launch"
+date = "2026-12-07"
+note = "Generated scaffold stub; working implementation already exists in SigmaOS-launch. Repo archived (reversible via unarchive)."
