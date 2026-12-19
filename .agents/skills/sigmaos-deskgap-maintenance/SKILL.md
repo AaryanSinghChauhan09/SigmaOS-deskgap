@@ -1,6 +1,6 @@
 ---
 name: sigmaos-deskgap-maintenance
-description: Maintain SigmaOS-deskgap (system): SigmaOS DeskGap — desktop app framework using system WebView
+description: "Maintain SigmaOS-deskgap (system): SigmaOS DeskGap — desktop app framework using system WebView"
 ---
 
 # SigmaOS-deskgap Maintenance & Parity Skill
