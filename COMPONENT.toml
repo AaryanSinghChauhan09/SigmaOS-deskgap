@@ -2,7 +2,7 @@
 name = "SigmaOS-deskgap"
 version = "0.1.0"
 category = "GUI Frameworks"
-description = "SigmaOS DeskGap — desktop app framework using system WebView"
+description = "DeskGap — desktop app framework using system WebView"
 language = "rust"
 license = "GPL-3.0-or-later"
 

@@ -4,7 +4,7 @@
 
 ## 1. Current Working Status
 
-- **Description:** SigmaOS DeskGap — desktop app framework using system WebView
+- **Description:** DeskGap — desktop app framework using system WebView
 - **Working State:** **Implemented & Tested**
 - **Component Metadata:** Name `SigmaOS-deskgap` · Version `0.1.0` · Kind `-deskgap` · Category `gui-platform`
 - **Declared Maturity:** `Unspecified` | **Active Registry (`COMPONENTS-ACTIVE.toml`):** No

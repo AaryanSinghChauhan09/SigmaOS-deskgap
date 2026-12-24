@@ -1,6 +1,6 @@
 # SigmaOS-deskgap Component Wiki
 
-SigmaOS DeskGap — desktop app framework using system WebView
+DeskGap — desktop app framework using system WebView
 
 ## Overview
 

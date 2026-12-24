@@ -13,7 +13,7 @@ Use this skill whenever modifying `SigmaOS-deskgap` code, tests, manifests, or d
 |-------|-------|
 | **Name** | `SigmaOS-deskgap` |
 | **Kebab** | `deskgap` |
-| **Description** | SigmaOS DeskGap — desktop app framework using system WebView |
+| **Description** | DeskGap — desktop app framework using system WebView |
 | **Version** | 0.1.0 |
 | **Kind** | component |
 | **Category** | gui-platform |

@@ -7,7 +7,7 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 ## Current working status
 
 - **Component:** SigmaOS-deskgap
-- **Description:** SigmaOS DeskGap — desktop app framework using system WebView
+- **Description:** DeskGap — desktop app framework using system WebView
 - **Implementation:** Rust — 2 source file(s), ~384 LOC + 1 shell script(s), ~79 LOC
 - **Language:** rust · **Maturity:** Consolidated
 - **Tests:** no `tests/` dir · **CI workflows:** 1
